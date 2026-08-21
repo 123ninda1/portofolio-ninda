@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio - Ninda Reskyta</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="logo">Ninda<span>.</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">Tentang</a></li>
+      <li><a href="#skills">Keahlian</a></li>
+      <li><a href="#hobby">Hobi</a></li>
+      <li><a href="#contact">Kontak</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="about">
+    <div class="hero-content">
+      <span class="badge">Siswa TJKT</span>
+      <h1>Halo, Saya <span class="highlight">Ninda Reskyta</span></h1>
+      <p>Siswa Kelas 12 Jurusan TJKT di SMK N 6 Palu. Memiliki ketertarikan tinggi pada dunia jaringan, perangkat keras komputer, dan dasar-dasar pemrograman.</p>
+      <a href="#contact" class="btn-primary">Hubungi Saya</a>
+    </div>
+    <div class="hero-card">
+      <div class="profile-icon">
+        <i class="fa-solid fa-user-graduate"></i>
+      </div>
+      <h3>Ninda Reskyta</h3>
+      <p>SMK N 6 PALU</p>
+    </div>
+  </section>
+
+  <!-- Skills & Experience Section -->
+  <section class="section" id="skills">
+    <h2 class="section-title">Pengalaman & Keahlian</h2>
+    <div class="grid-container">
+      
+      <div class="card">
+        <div class="card-icon"><i class="fa-solid fa-code"></i></div>
+        <h3>Algoritma Dasar</h3>
+        <p>Memahami logika pemecahan masalah dan alur pemrograman dasar untuk menyelesaikan komputasi.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon"><i class="fa-solid fa-diagram-project"></i></div>
+        <h3>Flowchart Dasar</h3>
+        <p>Mampu merancang diagram alir untuk menggambarkan proses logika suatu sistem secara terstruktur.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon"><i class="fa-solid fa-network-wired"></i></div>
+        <h3>Crimping Kabel LAN</h3>
+        <p>Terampil menyusun dan memotong kabel UTP serta memasang konektor RJ45 (Straight & Cross) dengan presisi.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon"><i class="fa-solid fa-desktop"></i></div>
+        <h3>Perakitan PC</h3>
+        <p>Memahami komponen hardware komputer, tata cara merakit PC dari awal, serta melakukan pengecekan fungsi.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Hobby Section -->
+  <section class="section bg-light" id="hobby">
+    <h2 class="section-title">Hobi & Ketertarikan</h2>
+    <div class="hobby-box">
+      <i class="fa-solid fa-music hobby-icon"></i>
+      <h3>Mendengarkan Musik</h3>
+      <p>Mendengarkan musik membantu meningkatkan fokus saat belajar teknis jaringan maupun saat mengasah logika pemrograman.</p>
+      <button id="musicBtn" class="btn-secondary">Putar Ilustrasi Musik</button>
+      <p id="musicStatus" class="music-status"></p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <h2 class="section-title">Mari Terhubung</h2>
+    <div class="contact-card">
+      <p>Ingin berdiskusi atau berkolaborasi? Kirimkan pesan singkat di bawah ini!</p>
+      <form id="contactForm">
+        <input type="text" placeholder="Nama Anda" required>
+        <input type="email" placeholder="Email Anda" required>
+        <textarea rows="4" placeholder="Pesan Anda" required></textarea>
+        <button type="submit" class="btn-primary">Kirim Pesan</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Ninda Reskyta. SMK N 6 Palu - TJKT.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
